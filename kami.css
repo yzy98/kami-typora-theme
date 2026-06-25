@@ -1,0 +1,703 @@
+/*
+ * Kami Typora Theme
+ * Warm parchment, ink-blue accent, serif-led hierarchy.
+ *
+ * Install by placing this file in Typora's theme folder, then restart Typora
+ * and choose "Kami" from the Themes menu.
+ */
+
+:root {
+  --bg-color: #f5f4ed;
+  --text-color: #141413;
+  --md-char-color: #9b988d;
+  --meta-content-color: #6b6a64;
+  --primary-color: #1b365d;
+  --primary-btn-border-color: #1b365d;
+  --primary-btn-text-color: #faf9f5;
+  --window-border: 1px solid #e8e6dc;
+  --active-file-bg-color: #e4ecf5;
+  --active-file-text-color: #141413;
+  --active-file-border-color: #1b365d;
+  --side-bar-bg-color: #f0eee5;
+  --item-hover-bg-color: #e8e6dc;
+  --item-hover-text-color: #141413;
+  --monospace: "JetBrains Mono", "SF Mono", "Fira Code", Consolas, Monaco,
+    "TsangerJinKai02", "Source Han Serif SC", monospace;
+
+  --kami-parchment: #f5f4ed;
+  --kami-ivory: #faf9f5;
+  --kami-warm-sand: #e8e6dc;
+  --kami-brand: #1b365d;
+  --kami-brand-light: #2d5a8a;
+  --kami-near-black: #141413;
+  --kami-dark-warm: #3d3d3a;
+  --kami-olive: #504e49;
+  --kami-stone: #6b6a64;
+  --kami-border: #e8e6dc;
+  --kami-border-soft: #e5e3d8;
+  --kami-tag-bg: #eef2f7;
+  --kami-code-bg: #faf9f5;
+  --kami-code-fg: #141413;
+  --kami-serif: Charter, Georgia, Palatino, "Times New Roman",
+    "TsangerJinKai02", "Source Han Serif SC", "Noto Serif CJK SC",
+    "Songti SC", "STSong", "YuMincho", "Yu Mincho",
+    "Hiragino Mincho ProN", serif;
+  --kami-mono: var(--monospace);
+}
+
+html {
+  font-size: 17px;
+  background: var(--kami-parchment);
+  color: var(--kami-near-black);
+  font-family: var(--kami-serif);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: var(--kami-parchment);
+  color: var(--kami-near-black);
+  font-family: var(--kami-serif);
+  line-height: 1.55;
+}
+
+#write {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 56px 68px 96px;
+  color: var(--kami-near-black);
+  font-family: var(--kami-serif);
+  font-size: 1rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+
+#write > *:first-child {
+  margin-top: 0;
+}
+
+#write p {
+  margin: 0.78rem 0;
+}
+
+#write strong {
+  color: var(--kami-near-black);
+  font-weight: 600;
+}
+
+#write em {
+  color: var(--kami-dark-warm);
+  font-style: italic;
+}
+
+#write a {
+  color: var(--kami-brand);
+  text-decoration: none;
+  border-bottom: 1px solid #d0dce9;
+}
+
+#write a:hover {
+  color: var(--kami-brand-light);
+  border-bottom-color: var(--kami-brand-light);
+}
+
+#write h1,
+#write h2,
+#write h3,
+#write h4,
+#write h5,
+#write h6 {
+  position: relative;
+  color: var(--kami-near-black);
+  font-family: var(--kami-serif);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: 0;
+}
+
+#write h1 {
+  margin: 2.5rem 0 1rem;
+  padding-bottom: 0.65rem;
+  font-size: 2.25rem;
+  border-bottom: 1px solid var(--kami-border);
+}
+
+#write h1::before {
+  content: "";
+  display: block;
+  width: 42px;
+  height: 3px;
+  margin-bottom: 0.9rem;
+  background: var(--kami-brand);
+  border-radius: 2px;
+}
+
+#write h2 {
+  margin: 2.15rem 0 0.75rem;
+  padding-left: 0.72rem;
+  font-size: 1.45rem;
+  border-left: 4px solid var(--kami-brand);
+  border-radius: 2px;
+}
+
+#write h3 {
+  margin: 1.55rem 0 0.45rem;
+  font-size: 1.16rem;
+}
+
+#write h4 {
+  margin: 1.25rem 0 0.4rem;
+  color: var(--kami-dark-warm);
+  font-size: 1rem;
+}
+
+#write h5,
+#write h6 {
+  margin: 1rem 0 0.35rem;
+  color: var(--kami-stone);
+  font-size: 0.86rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+#write blockquote {
+  margin: 1.2rem 0;
+  padding: 0.35rem 0 0.35rem 1rem;
+  color: var(--kami-olive);
+  border-left: 3px solid var(--kami-brand);
+}
+
+#write blockquote p {
+  margin: 0.45rem 0;
+}
+
+#write ul,
+#write ol {
+  margin: 0.75rem 0;
+  padding-left: 1.35rem;
+}
+
+#write li {
+  margin: 0.28rem 0;
+  padding-left: 0.1rem;
+}
+
+#write li::marker {
+  color: var(--kami-brand);
+  font-weight: 500;
+}
+
+#write .task-list {
+  padding-left: 1.15rem;
+}
+
+#write .task-list-item input {
+  margin-right: 0.45rem;
+  accent-color: var(--kami-brand);
+}
+
+#write hr {
+  height: 1px;
+  margin: 2rem 0;
+  background: var(--kami-border);
+  border: 0;
+}
+
+#write mark {
+  padding: 0.04em 0.22em;
+  color: var(--kami-near-black);
+  background: #e4ecf5;
+  border-radius: 3px;
+}
+
+#write code,
+#write tt {
+  padding: 0.12em 0.36em;
+  color: var(--kami-brand);
+  background: var(--kami-tag-bg);
+  border-radius: 4px;
+  font-family: var(--kami-mono);
+  font-size: 0.86em;
+}
+
+/* Typora code fences use .md-fences before CodeMirror renders, then .cm-s-inner. */
+.md-fences,
+.cm-s-inner {
+  color: var(--kami-code-fg);
+  background-color: var(--kami-code-bg);
+  border: 1px solid var(--kami-border);
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px var(--kami-border-soft);
+  font-family: var(--kami-mono);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.md-fences,
+#write pre.md-meta-block {
+  margin: 1.1rem 0;
+  padding: 1rem 1.1rem;
+}
+
+#write pre.md-meta-block {
+  color: var(--kami-olive);
+  background: var(--kami-code-bg);
+  border: 1px solid var(--kami-border);
+  border-radius: 8px;
+  font-family: var(--kami-mono);
+  line-height: 1.55;
+}
+
+.md-fences {
+  overflow: visible;
+}
+
+.md-fences .CodeMirror,
+.md-fences .CodeMirror-scroll,
+.md-fences .CodeMirror-sizer,
+.md-fences .CodeMirror-lines {
+  height: auto;
+  max-height: none;
+  overflow: visible;
+}
+
+.md-fences code,
+.md-fences pre,
+.cm-s-inner pre {
+  color: inherit;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+#write .md-fences code,
+#write pre.md-fences code {
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+.md-fences .code-tooltip,
+.md-fences .code-tooltip input,
+.ty-cm-lang-input,
+.ty-cm-lang-input:focus {
+  color: var(--kami-brand);
+  background-color: var(--kami-tag-bg);
+  border: 1px solid #d0dce9;
+  border-radius: 4px;
+  box-shadow: none;
+  font-family: var(--kami-mono);
+  font-size: 0.78rem;
+}
+
+.cm-s-inner,
+.cm-s-inner .CodeMirror-gutters {
+  color: var(--kami-code-fg);
+  background-color: var(--kami-code-bg);
+}
+
+.cm-s-inner .CodeMirror-gutters {
+  border-right: 1px solid var(--kami-border);
+  box-shadow: none;
+}
+
+.cm-s-inner .CodeMirror-guttermarker,
+.cm-s-inner .CodeMirror-guttermarker-subtle,
+.cm-s-inner .CodeMirror-linenumber {
+  color: var(--kami-stone);
+}
+
+.cm-s-inner .CodeMirror-cursor {
+  border-left: 1px solid var(--kami-brand);
+}
+
+.cm-s-inner div.CodeMirror-selected,
+.cm-s-inner.CodeMirror-focused div.CodeMirror-selected,
+.cm-s-inner .CodeMirror-line::selection,
+.cm-s-inner .CodeMirror-line > span::selection,
+.cm-s-inner .CodeMirror-line > span > span::selection {
+  background: #d6e1ee;
+}
+
+.cm-s-inner .CodeMirror-activeline-background {
+  background: var(--kami-parchment);
+}
+
+.cm-s-inner .cm-keyword,
+.cm-s-inner .cm-operator,
+.cm-s-inner .cm-variable-2,
+.cm-s-inner .cm-variable-3,
+.cm-s-inner .cm-builtin,
+.cm-s-inner .cm-atom,
+.cm-s-inner .cm-number,
+.cm-s-inner .cm-def,
+.cm-s-inner .cm-string,
+.cm-s-inner .cm-string-2,
+.cm-s-inner .cm-comment,
+.cm-s-inner .cm-variable,
+.cm-s-inner .cm-tag,
+.cm-s-inner .cm-meta,
+.cm-s-inner .cm-attribute,
+.cm-s-inner .cm-property,
+.cm-s-inner .cm-qualifier,
+.cm-s-inner span.cm-keyword,
+.cm-s-inner span.cm-def,
+.cm-s-inner span.cm-tag,
+.cm-s-inner span.cm-attribute {
+  background: transparent;
+}
+
+.cm-s-inner .cm-keyword,
+.cm-s-inner .cm-tag,
+.cm-s-inner .cm-attribute,
+.cm-s-inner .cm-qualifier,
+.cm-s-inner span.cm-keyword,
+.cm-s-inner span.cm-tag,
+.cm-s-inner span.cm-attribute {
+  color: var(--kami-brand);
+}
+
+.cm-s-inner .cm-operator,
+.cm-s-inner .cm-def,
+.cm-s-inner .cm-variable,
+.cm-s-inner .cm-variable-2,
+.cm-s-inner .cm-variable-3,
+.cm-s-inner .cm-property,
+.cm-s-inner span.cm-def {
+  color: var(--kami-near-black);
+}
+
+.cm-s-inner .cm-string,
+.cm-s-inner .cm-string-2,
+.cm-s-inner .cm-number,
+.cm-s-inner .cm-atom,
+.cm-s-inner span.cm-number {
+  color: var(--kami-dark-warm);
+}
+
+.cm-s-inner .cm-comment,
+.cm-s-inner span.cm-comment {
+  color: var(--kami-stone);
+}
+
+.cm-s-inner .cm-meta,
+.cm-s-inner .cm-builtin {
+  color: var(--kami-olive);
+}
+
+.cm-s-inner .cm-error {
+  color: var(--kami-brand);
+  background-color: #e4ecf5;
+}
+
+.cm-s-inner .CodeMirror-matchingbracket {
+  color: var(--kami-brand);
+  text-decoration: underline;
+}
+
+#write table {
+  width: 100%;
+  margin: 1.1rem 0;
+  border-collapse: collapse;
+  break-inside: avoid;
+  font-size: 0.92rem;
+}
+
+#write th {
+  padding: 0.55rem 0.65rem;
+  color: var(--kami-dark-warm);
+  background: var(--kami-ivory);
+  border-top: 1px solid var(--kami-border);
+  border-bottom: 1px solid var(--kami-border);
+  font-weight: 500;
+  text-align: left;
+}
+
+#write td {
+  padding: 0.52rem 0.65rem;
+  border-bottom: 1px solid var(--kami-border-soft);
+  vertical-align: top;
+}
+
+#write tbody tr:nth-child(even) td {
+  background: #faf9f5;
+}
+
+#write img {
+  display: block;
+  max-width: 100%;
+  margin: 1rem auto;
+  border-radius: 8px;
+}
+
+#write figure {
+  margin: 1.2rem 0;
+}
+
+#write figcaption,
+#write .md-image > .md-meta {
+  color: var(--kami-stone);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+#write sup,
+#write sub {
+  color: var(--kami-brand);
+}
+
+#write .footnotes {
+  margin-top: 2rem;
+  color: var(--kami-olive);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--kami-border);
+}
+
+#write .md-toc {
+  margin: 1.4rem 0;
+  padding: 1rem 1.15rem;
+  background: var(--kami-ivory);
+  border: 1px solid var(--kami-border);
+  border-radius: 8px;
+}
+
+#write .md-toc-content {
+  color: var(--kami-dark-warm);
+}
+
+#write .md-toc-h1,
+#write .md-toc-h2,
+#write .md-toc-h3,
+#write .md-toc-h4,
+#write .md-toc-h5,
+#write .md-toc-h6 {
+  margin: 0.25rem 0;
+}
+
+.md-meta,
+.md-content,
+.md-url,
+.md-footnote,
+.md-def-name,
+.md-def-content {
+  color: var(--kami-stone);
+  font-family: var(--kami-mono);
+}
+
+.md-image,
+.md-link {
+  color: var(--kami-brand);
+}
+
+.md-tag {
+  color: var(--kami-brand);
+}
+
+.md-rawblock-control,
+.md-rawblock-tooltip {
+  background: var(--kami-ivory);
+  border-color: var(--kami-border);
+  color: var(--kami-dark-warm);
+}
+
+.mathjax-block,
+.md-math-block {
+  color: var(--kami-near-black);
+}
+
+content,
+#typora-source {
+  color: var(--kami-near-black);
+  background: var(--kami-parchment);
+  font-family: var(--kami-mono);
+}
+
+.cm-s-typora-default.CodeMirror {
+  color: var(--kami-near-black);
+  background: var(--kami-parchment);
+  font-family: var(--kami-mono);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.cm-s-typora-default .cm-header {
+  color: var(--kami-brand);
+  font-family: var(--kami-serif);
+  font-weight: 500;
+}
+
+.cm-s-typora-default .cm-quote,
+.cm-s-typora-default .cm-link {
+  color: var(--kami-brand);
+}
+
+.cm-s-typora-default .cm-comment,
+.cm-s-typora-default .cm-meta {
+  color: var(--kami-stone);
+}
+
+.cm-s-typora-default .cm-string,
+.cm-s-typora-default .cm-strong {
+  color: var(--kami-near-black);
+  font-weight: 600;
+}
+
+.cm-s-typora-default .cm-em {
+  color: var(--kami-dark-warm);
+  font-style: italic;
+}
+
+.file-node-content,
+.file-list-item,
+.outline-item {
+  color: var(--kami-dark-warm);
+  font-family: var(--kami-serif);
+}
+
+.file-node-content:hover,
+.file-list-item:hover,
+.outline-item:hover {
+  background: var(--item-hover-bg-color);
+  color: var(--kami-near-black);
+}
+
+.file-node.active > .file-node-content,
+.file-list-item.active {
+  background: var(--active-file-bg-color);
+  color: var(--active-file-text-color);
+  border-left: 3px solid var(--active-file-border-color);
+}
+
+.sidebar,
+#typora-sidebar {
+  background: var(--side-bar-bg-color);
+  border-right: 1px solid var(--kami-border);
+}
+
+.sidebar-tabs {
+  border-bottom: 1px solid var(--kami-border);
+}
+
+.sidebar-tab.active {
+  color: var(--kami-brand);
+  border-bottom-color: var(--kami-brand);
+}
+
+.ty-preferences,
+.modal-content,
+.modal-dialog,
+.context-menu {
+  background: var(--kami-ivory);
+  color: var(--kami-near-black);
+  border-color: var(--kami-border);
+  font-family: var(--kami-serif);
+}
+
+button,
+.btn {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background: var(--kami-brand);
+  border-color: var(--kami-brand);
+  color: var(--kami-ivory);
+}
+
+.btn-default,
+.btn-secondary {
+  background: var(--kami-warm-sand);
+  border-color: var(--kami-border);
+  color: var(--kami-dark-warm);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--kami-parchment);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8d5c9;
+  border: 3px solid var(--kami-parchment);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c8c4b6;
+}
+
+@media screen and (max-width: 760px) {
+  html {
+    font-size: 16px;
+  }
+
+  #write {
+    max-width: none;
+    padding: 36px 26px 72px;
+  }
+
+  #write h1 {
+    font-size: 1.9rem;
+  }
+
+  #write h2 {
+    font-size: 1.3rem;
+  }
+}
+
+@media print {
+  html,
+  body,
+  #write {
+    background: var(--kami-parchment);
+  }
+
+  .typora-export {
+    background: var(--kami-parchment);
+    color: var(--kami-near-black);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .typora-export #write {
+    max-width: none;
+    padding: 0;
+    font-size: 10.5pt;
+  }
+
+  .typora-export h1 {
+    font-size: 24pt;
+    page-break-after: avoid;
+  }
+
+  .typora-export h2 {
+    font-size: 16pt;
+    page-break-after: avoid;
+  }
+
+  .typora-export h3 {
+    font-size: 13pt;
+    page-break-after: avoid;
+  }
+
+  .typora-export p,
+  .typora-export li,
+  .typora-export blockquote,
+  .typora-export table {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .typora-export pre,
+  .typora-export blockquote,
+  .typora-export table,
+  .typora-export img {
+    break-inside: avoid;
+  }
+}
